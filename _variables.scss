@@ -1,0 +1,40 @@
+﻿// Variables de couleurs
+$primary-color: #6c63ff;
+$secondary-color: #4a44c6;
+$accent-color: #ff6584;
+$dark-color: #2d2b55;
+$light-color: #f8f9fa;
+$text-color: #333333;
+$text-light: #777777;
+$white: #ffffff;
+$shadow-color: rgba(0, 0, 0, 0.1);
+$shadow-hover: rgba(0, 0, 0, 0.15);
+
+// Variables de polices
+$font-primary: "Poppins", sans-serif;
+$font-secondary: "Roboto", sans-serif;
+
+// Variables de tailles
+$font-size-small: 0.875rem;
+$font-size-normal: 1rem;
+$font-size-medium: 1.125rem;
+$font-size-large: 1.5rem;
+$font-size-xlarge: 2rem;
+
+// Variables d'espacement
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 1.5rem;
+$spacing-lg: 2rem;
+$spacing-xl: 3rem;
+
+// Variables de bordures
+$border-radius-sm: 0.5rem;
+$border-radius-md: 0.75rem;
+$border-radius-lg: 1rem;
+$border-radius-circle: 50%;
+
+// Variables de transitions
+$transition-fast: 0.2s ease;
+$transition-normal: 0.3s ease;
+$transition-slow: 0.5s ease;

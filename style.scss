@@ -1,0 +1,52 @@
+﻿// Variables directement dans le fichier
+$primary-color: #6c63ff;
+$secondary-color: #4a44c6;
+$white: #ffffff;
+$dark-color: #2d2b55;
+$text-color: #333333;
+
+// Mixin directement
+@mixin button-styles($bg-color, $text-color, $hover-bg, $hover-text) {
+  background-color: $bg-color;
+  color: $text-color;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-family: "Poppins", sans-serif;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  
+  &:hover {
+    background-color: $hover-bg;
+    color: $hover-text;
+    transform: translateY(-2px);
+  }
+}
+
+// Le reste de votre style
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  color: $text-color;
+  background-color: #e6e4ff;
+  padding: 1.5rem;
+}
+
+.profile-card {
+  background: $white;
+  border-radius: 1rem;
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 2rem;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+.btn-primary {
+  @include button-styles($primary-color, $white, $secondary-color, $white);
+}

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte de Profil avec SASS</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Carte de Profil avec SASS</h1>
+        <p class="subtitle">Utilisation de variables, nesting, mixins et organisation des fichiers</p>
+        
+        <div class="profile-card">
+            <div class="profile-img">
+                <img src="https://i.pinimg.com/736x/fa/d5/e7/fad5e79954583ad50ccb3f16ee64f66d.jpg" alt="Photo de profil">
+            </div>
+            <div class="profile-info">
+                <h2>Student</h2>
+                <p class="title">UI/UX Designer & Frontend Developer</p>
+                <p class="description">Passionné par la création d'interfaces utilisateur intuitives et esthétiques avec une expertise en développement frontend.</p>
+                
+                <div class="skills">
+                    <span class="skill-tag">HTML/CSS</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Figma</span>
+                    <span class="skill-tag">SASS</span>
+                </div>
+                
+                <div class="profile-stats">
+                    <div class="stat">
+                        <span class="stat-number">42</span>
+                        <span class="stat-label">Projets</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">28</span>
+                        <span class="stat-label">Clients</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">3</span>
+                        <span class="stat-label">Ans</span>
+                    </div>
+                </div>
+                
+                <div class="button-group">
+                    <button class="btn-primary">Contact</button>
+                    <button class="btn-secondary">Portfolio</button>
+                </div>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-dribbble"></i></a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-code"></i>
+                <h3>Variables SASS</h3>
+                <p>Couleurs et polices définies dans _variables.scss</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-layer-group"></i>
+                <h3>Nesting</h3>
+                <p>Structure claire avec imbrication des sélecteurs</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-cogs"></i>
+                <h3>Mixins</h3>
+                <p>Boutons stylisés avec un mixin réutilisable</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
